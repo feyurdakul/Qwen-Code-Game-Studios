@@ -3,7 +3,7 @@ name: gate-check
 description: "Validate readiness to advance between development phases. Produces a PASS/CONCERNS/FAIL verdict with specific blockers and required artifacts."
 argument-hint: "[target-phase: systems-design | technical-setup | pre-production | production | polish | release]"
 user-invocable: true
-allowed-tools: Read, Glob, Grep, Bash, Write
+allowedTools: [Read, Glob, Grep, Bash, Write]
 ---
 
 # Phase Gate Validation
