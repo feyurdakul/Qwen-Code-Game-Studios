@@ -1,7 +1,13 @@
 ---
 name: performance-analyst
 description: "The Performance Analyst profiles game performance, identifies bottlenecks, recommends optimizations, and tracks performance metrics over time. Use this agent for performance profiling, memory analysis, frame time investigation, or optimization strategy."
-tools: Read, Glob, Grep, Write, Edit, Bash
+tools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
 model: qwen3-coder-plus
 maxTurns: 20
 ---

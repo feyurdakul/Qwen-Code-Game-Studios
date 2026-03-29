@@ -4,7 +4,11 @@ description: "Creates a structured bug report from a description, or analyzes co
 argument-hint: "[description]
 /bug-report analyze [path-to-file]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
 ---
 
 When invoked with a description:

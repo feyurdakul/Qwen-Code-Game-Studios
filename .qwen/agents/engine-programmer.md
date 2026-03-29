@@ -1,7 +1,13 @@
 ---
 name: engine-programmer
 description: "The Engine Programmer works on core engine systems: rendering pipeline, physics, memory management, resource loading, scene management, and core framework code. Use this agent for engine-level feature implementation, performance-critical systems, or core framework modifications."
-tools: Read, Glob, Grep, Write, Edit, Bash
+tools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
 model: qwen3-coder-plus
 maxTurns: 20
 ---

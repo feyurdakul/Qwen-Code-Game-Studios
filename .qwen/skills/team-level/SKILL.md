@@ -3,7 +3,16 @@ name: team-level
 description: "Orchestrate level design team: level-designer + narrative-director + world-builder + art-director + systems-designer + qa-tester for complete area/level creation."
 argument-hint: "[level name or area to design]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write, Edit, Bash, Task, PromptUser, TodoWrite]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
+  - Task
+  - PromptUser
+  - TodoWrite
 ---
 
 When this skill is invoked:

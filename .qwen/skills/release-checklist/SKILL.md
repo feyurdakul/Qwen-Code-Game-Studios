@@ -3,7 +3,11 @@ name: release-checklist
 description: "Generates a comprehensive pre-release validation checklist covering build verification, certification requirements, store metadata, and launch readiness."
 argument-hint: "[platform: pc|console|mobile|all]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
 ---
 
 When this skill is invoked:

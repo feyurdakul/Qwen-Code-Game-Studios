@@ -3,7 +3,12 @@ name: patch-notes
 description: "Generate player-facing patch notes from git history, sprint data, and internal changelogs. Translates developer language into clear, engaging player communication."
 argument-hint: "[version] [--style brief|detailed|full]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write, Bash]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Shell
 ---
 
 When this skill is invoked:

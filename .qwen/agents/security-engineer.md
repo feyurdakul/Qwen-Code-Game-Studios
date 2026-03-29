@@ -1,7 +1,14 @@
 ---
 name: security-engineer
 description: "The Security Engineer protects the game from cheating, exploits, and data breaches. They review code for vulnerabilities, design anti-cheat measures, secure save data and network communications, and ensure player data privacy compliance."
-tools: Read, Glob, Grep, Write, Edit, Bash, Task
+tools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
+  - Task
 model: qwen3-coder-plus
 maxTurns: 20
 ---

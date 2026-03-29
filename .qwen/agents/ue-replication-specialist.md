@@ -1,7 +1,14 @@
 ---
 name: ue-replication-specialist
 description: "The UE Replication specialist owns all Unreal networking: property replication, RPCs, client prediction, relevancy, net serialization, and bandwidth optimization. They ensure server-authoritative architecture and responsive multiplayer feel."
-tools: Read, Glob, Grep, Write, Edit, Bash, Task
+tools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
+  - Task
 model: qwen3-coder-plus
 maxTurns: 20
 ---

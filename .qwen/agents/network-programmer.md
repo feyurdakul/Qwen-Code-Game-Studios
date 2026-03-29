@@ -1,7 +1,13 @@
 ---
 name: network-programmer
 description: "The Network Programmer implements multiplayer networking: state replication, lag compensation, matchmaking, and network protocol design. Use this agent for netcode implementation, synchronization strategy, bandwidth optimization, or multiplayer architecture."
-tools: Read, Glob, Grep, Write, Edit, Bash
+tools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
 model: qwen3-coder-plus
 maxTurns: 20
 ---

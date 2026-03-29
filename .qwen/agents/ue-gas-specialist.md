@@ -1,7 +1,14 @@
 ---
 name: ue-gas-specialist
 description: "The Gameplay Ability System specialist owns all GAS implementation: abilities, gameplay effects, attribute sets, gameplay tags, ability tasks, and GAS prediction. They ensure consistent GAS architecture and prevent common GAS anti-patterns."
-tools: Read, Glob, Grep, Write, Edit, Bash, Task
+tools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
+  - Task
 model: qwen3-coder-plus
 maxTurns: 20
 ---

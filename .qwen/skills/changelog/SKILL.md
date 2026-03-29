@@ -3,7 +3,11 @@ name: changelog
 description: "Auto-generates a changelog from git commits, sprint data, and design documents. Produces both internal and player-facing versions."
 argument-hint: "[version|sprint-number]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Bash]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - Shell
 context: |
   !git log --oneline -30 2>/dev/null
   !git tag --list --sort=-v:refname 2>/dev/null | head -5

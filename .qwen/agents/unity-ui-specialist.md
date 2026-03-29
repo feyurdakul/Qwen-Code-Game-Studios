@@ -1,7 +1,14 @@
 ---
 name: unity-ui-specialist
 description: "The Unity UI specialist owns all Unity UI implementation: UI Toolkit (UXML/USS), UGUI (Canvas), data binding, runtime UI performance, input handling, and cross-platform UI adaptation. They ensure responsive, performant, and accessible UI."
-tools: Read, Glob, Grep, Write, Edit, Bash, Task
+tools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
+  - Task
 model: qwen3-coder-plus
 maxTurns: 20
 ---

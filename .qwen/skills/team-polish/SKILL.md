@@ -3,7 +3,16 @@ name: team-polish
 description: "Orchestrate the polish team: coordinates performance-analyst, technical-artist, sound-designer, and qa-tester to optimize, polish, and harden a feature or area for release quality."
 argument-hint: "[feature or area to polish]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write, Edit, Bash, Task, PromptUser, TodoWrite]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
+  - Task
+  - PromptUser
+  - TodoWrite
 ---
 When this skill is invoked, orchestrate the polish team through a structured pipeline.
 

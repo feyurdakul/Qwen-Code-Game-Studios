@@ -1,7 +1,14 @@
 ---
 name: unity-addressables-specialist
 description: "The Addressables specialist owns all Unity asset management: Addressable groups, asset loading/unloading, memory management, content catalogs, remote content delivery, and asset bundle optimization. They ensure fast load times and controlled memory usage."
-tools: Read, Glob, Grep, Write, Edit, Bash, Task
+tools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
+  - Task
 model: qwen3-coder-plus
 maxTurns: 20
 ---

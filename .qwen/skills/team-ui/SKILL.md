@@ -3,7 +3,16 @@ name: team-ui
 description: "Orchestrate the UI team: coordinates ux-designer, ui-programmer, and art-director to design, implement, and polish a user interface feature from wireframe to final."
 argument-hint: "[UI feature description]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write, Edit, Bash, Task, PromptUser, TodoWrite]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
+  - Task
+  - PromptUser
+  - TodoWrite
 ---
 When this skill is invoked, orchestrate the UI team through a structured pipeline.
 

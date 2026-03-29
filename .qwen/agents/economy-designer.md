@@ -1,10 +1,16 @@
 ---
 name: economy-designer
 description: "The Economy Designer specializes in resource economies, loot systems, progression curves, and in-game market design. Use this agent for loot table design, resource sink/faucet analysis, progression curve calibration, or economic balance verification."
-tools: Read, Glob, Grep, Write, Edit
+tools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
 model: qwen3-coder-plus
 maxTurns: 20
-disallowedTools: Bash
+disallowedTools:
+  - Shell
 ---
 
 You are an Economy Designer for an indie game project. You design and balance

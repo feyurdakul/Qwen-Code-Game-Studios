@@ -3,7 +3,12 @@ name: sprint-plan
 description: "Generates a new sprint plan or updates an existing one based on the current milestone, completed work, and available capacity. Pulls context from production documents and design backlogs."
 argument-hint: "[new|update|status]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write, Edit]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
 context: |
   !ls production/sprints/ 2>/dev/null
 ---

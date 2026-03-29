@@ -3,7 +3,16 @@ name: team-combat
 description: "Orchestrate the combat team: coordinates game-designer, gameplay-programmer, ai-programmer, technical-artist, sound-designer, and qa-tester to design, implement, and validate a combat feature end-to-end."
 argument-hint: "[combat feature description]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write, Edit, Bash, Task, PromptUser, TodoWrite]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
+  - Task
+  - PromptUser
+  - TodoWrite
 ---
 When this skill is invoked, orchestrate the combat team through a structured pipeline.
 

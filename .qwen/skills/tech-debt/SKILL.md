@@ -3,7 +3,11 @@ name: tech-debt
 description: "Track, categorize, and prioritize technical debt across the codebase. Scans for debt indicators, maintains a debt register, and recommends repayment scheduling."
 argument-hint: "[scan|add|prioritize|report]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
 ---
 When this skill is invoked:
 

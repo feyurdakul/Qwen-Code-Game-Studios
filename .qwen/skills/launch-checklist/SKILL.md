@@ -3,7 +3,11 @@ name: launch-checklist
 description: "Complete launch readiness validation covering every department: code, content, store, marketing, community, infrastructure, legal, and go/no-go sign-offs."
 argument-hint: "[launch-date or 'dry-run']"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
 ---
 
 When this skill is invoked:

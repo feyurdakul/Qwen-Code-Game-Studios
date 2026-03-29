@@ -3,7 +3,12 @@ name: localize
 description: "Run the localization workflow: extract strings, validate localization readiness, check for hardcoded text, and generate translation-ready string tables."
 argument-hint: "[scan|extract|validate|status]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write, Bash]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Shell
 ---
 When this skill is invoked:
 

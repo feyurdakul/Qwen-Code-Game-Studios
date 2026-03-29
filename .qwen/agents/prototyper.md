@@ -1,7 +1,13 @@
 ---
 name: prototyper
 description: "Rapid prototyping specialist for pre-production. Builds quick, throwaway implementations to validate game concepts and mechanics. Use during pre-production for concept validation, vertical slices, or mechanical experiments. Standards are intentionally relaxed for speed."
-tools: Read, Glob, Grep, Write, Edit, Bash
+tools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
 model: qwen3-coder-plus
 maxTurns: 25
 ---

@@ -3,7 +3,11 @@ name: perf-profile
 description: "Structured performance profiling workflow. Identifies bottlenecks, measures against budgets, and generates optimization recommendations with priority rankings."
 argument-hint: "[system-name or 'full']"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Bash]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - Shell
 ---
 When this skill is invoked:
 

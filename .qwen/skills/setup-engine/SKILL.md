@@ -3,7 +3,15 @@ name: setup-engine
 description: "Configure the project's game engine and version. Pins the engine in QWEN.md, detects knowledge gaps, and populates engine reference docs via WebSearch when the version is beyond the LLM's training data."
 argument-hint: "[engine version] or no args for guided selection"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write, Edit, WebSearch, WebFetch, Task]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - WebSearch
+  - WebFetch
+  - Task
 ---
 
 When this skill is invoked:

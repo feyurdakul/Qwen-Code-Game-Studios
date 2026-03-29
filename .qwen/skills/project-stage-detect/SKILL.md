@@ -3,7 +3,11 @@ name: project-stage-detect
 description: "Automatically analyze project state, detect stage, identify gaps, and recommend next steps based on existing artifacts."
 argument-hint: "[optional: role filter like 'programmer' or 'designer']"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Bash]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - Shell
 ---
 
 # Project Stage Detection

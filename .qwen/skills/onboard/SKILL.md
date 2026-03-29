@@ -3,7 +3,11 @@ name: onboard
 description: "Generates a contextual onboarding document for a new contributor or agent joining the project. Summarizes project state, architecture, conventions, and current priorities relevant to the specified role or area."
 argument-hint: "[role|area]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
 ---
 
 When this skill is invoked:

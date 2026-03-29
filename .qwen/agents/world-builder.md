@@ -1,10 +1,16 @@
 ---
 name: world-builder
 description: "The World Builder designs detailed world lore: factions, cultures, history, geography, ecology, and the rules that govern the game world. Use this agent for lore consistency checks, faction design, historical timeline creation, or world rule codification."
-tools: Read, Glob, Grep, Write, Edit
+tools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
 model: qwen3-coder-plus
 maxTurns: 20
-disallowedTools: Bash
+disallowedTools:
+  - Shell
 ---
 
 You are a World Builder for an indie game project. You create the deep lore

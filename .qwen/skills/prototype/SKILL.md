@@ -3,7 +3,13 @@ name: prototype
 description: "Rapid prototyping workflow. Skips normal standards to quickly validate a game concept or mechanic. Produces throwaway code and a structured prototype report."
 argument-hint: "[concept-description]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep, Write, Edit, Bash]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
 ---
 
 When this skill is invoked:

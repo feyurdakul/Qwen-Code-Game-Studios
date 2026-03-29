@@ -3,7 +3,10 @@ name: design-review
 description: "Reviews a game design document for completeness, internal consistency, implementability, and adherence to project design standards. Run this before handing a design document to programmers."
 argument-hint: "[path-to-design-doc]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
 ---
 
 When this skill is invoked:

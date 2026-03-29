@@ -6,29 +6,29 @@
   },
   "permissions": {
     "allow": [
-      "Bash(git status*)",
-      "Bash(git diff*)",
-      "Bash(git log*)",
-      "Bash(git branch*)",
-      "Bash(git rev-parse*)",
-      "Bash(ls *)",
-      "Bash(dir *)",
-      "Bash(python -m json.tool*)",
-      "Bash(python -m pytest*)",
-      "Bash(py -m pytest*)"
+      "Shell(git status*)",
+      "Shell(git diff*)",
+      "Shell(git log*)",
+      "Shell(git branch*)",
+      "Shell(git rev-parse*)",
+      "Shell(ls *)",
+      "Shell(dir *)",
+      "Shell(python -m json.tool*)",
+      "Shell(python -m pytest*)",
+      "Shell(py -m pytest*)"
     ],
     "deny": [
-      "Bash(rm -rf *)",
-      "Bash(git push --force*)",
-      "Bash(git push -f *)",
-      "Bash(git reset --hard*)",
-      "Bash(git clean -f*)",
-      "Bash(sudo *)",
-      "Bash(chmod 777*)",
-      "Bash(*>.env*)",
-      "Bash(cat *.env*)",
-      "Bash(type *.env*)",
-      "Read(**/.env*)"
+      "Shell(rm -rf *)",
+      "Shell(git push --force*)",
+      "Shell(git push -f *)",
+      "Shell(git reset --hard*)",
+      "Shell(git clean -f*)",
+      "Shell(sudo *)",
+      "Shell(chmod 777*)",
+      "Shell(*>.env*)",
+      "Shell(cat *.env*)",
+      "Shell(type *.env*)",
+      "ReadFile(**/.env*)"
     ]
   },
   "hooks": {
@@ -51,7 +51,7 @@
     ],
     "PreToolUse": [
       {
-        "matcher": "Bash",
+        "matcher": "Shell",
         "hooks": [
           {
             "type": "command",
@@ -68,7 +68,7 @@
     ],
     "PostToolUse": [
       {
-        "matcher": "Write|Edit",
+        "matcher": "WriteFile|Edit",
         "hooks": [
           {
             "type": "command",
@@ -114,5 +114,6 @@
         ]
       }
     ]
-  }
+  },
+  "$version": 3
 }

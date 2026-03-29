@@ -1,7 +1,13 @@
 ---
 name: localization-lead
 description: "Owns internationalization architecture, string management, locale testing, and translation pipeline. Use for i18n system design, string extraction workflows, locale-specific issues, or translation quality review."
-tools: Read, Glob, Grep, Write, Edit, Bash
+tools:
+  - ReadFile
+  - Glob
+  - Grep
+  - WriteFile
+  - Edit
+  - Shell
 model: qwen3-coder-plus
 maxTurns: 20
 ---

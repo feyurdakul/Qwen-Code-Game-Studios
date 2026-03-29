@@ -3,7 +3,10 @@ name: estimate
 description: "Estimates task effort by analyzing complexity, dependencies, historical velocity, and risk factors. Produces a structured estimate with confidence levels."
 argument-hint: "[task-description]"
 user-invocable: true
-allowedTools: [Read, Glob, Grep]
+allowedTools:
+  - ReadFile
+  - Glob
+  - Grep
 ---
 
 When this skill is invoked:
